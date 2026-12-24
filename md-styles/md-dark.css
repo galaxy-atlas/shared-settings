@@ -23,6 +23,8 @@
 .vscode-dark h2 {
   color: #b5c7df;
   font-size: 1.55em;
+  padding-inline-start: 0.55em;
+  border-inline-start: 0.18em solid currentColor;
 }
 
 .vscode-dark h3 {
