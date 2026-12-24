@@ -6,13 +6,14 @@
   text-wrap: balance;
 }
 
+.vscode-dark :is(h1, h2) {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 .vscode-dark h1 {
-  color: #eef3ff;
+  color: #e0e4eb;
   font-size: 2em;
-  font-weight: 700;
-  padding-bottom: 0.35em;
-  border-bottom: 1px solid #a3baff38;
-  background: linear-gradient(90deg, #85bbff, #b7a3fa) left bottom / 3em 3px no-repeat;
 }
 
 .vscode-dark h1:first-child {
@@ -20,31 +21,31 @@
 }
 
 .vscode-dark h2 {
-  color: #96caff;
+  color: #b5c7df;
   font-size: 1.55em;
-  padding-bottom: 0;
-  padding-inline-start: 0.55em;
-  border-bottom: 0;
-  border-inline-start: 0.18em solid #79acf0;
 }
 
 .vscode-dark h3 {
-  color: #a9b8ff;
+  color: #bca9ed;
   font-size: 1.3em;
 }
 
+.vscode-dark :is(h4, h5, h6) {
+  font-weight: 700;
+}
+
 .vscode-dark h4 {
-  color: #cbb6f5;
+  color: #55e5cb;
   font-size: 1.15em;
 }
 
 .vscode-dark h5 {
-  color: #c0c9e3;
+  color: #ffca68;
   font-size: 1.05em;
 }
 
 .vscode-dark h6 {
-  color: #a5b1ca;
+  color: #ff91ac;
   font-size: 1em;
 }
 
