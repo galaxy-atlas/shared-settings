@@ -1,3 +1,51 @@
-h3 {
-  color: #2ecc71;
+/* VS Code Markdown 预览 · 深色主题 */
+.vscode-dark :is(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.45;
+  margin-block: 1.5em 0.6em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.vscode-dark h1 {
+  color: #f2f6ff;
+  font-size: 2em;
+  font-weight: 700;
+  margin-top: 0;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid #92beff38;
+  background: linear-gradient(90deg, #82baff, #62deb0) left bottom / 3em 3px no-repeat;
+}
+
+.vscode-dark h2 {
+  color: #92c5ff;
+  font-size: 1.55em;
+  padding-bottom: 0;
+  padding-inline-start: 0.55em;
+  border-bottom: 0;
+  border-inline-start: 0.18em solid #669fea;
+}
+
+.vscode-dark h3 {
+  color: #62deb0;
+  font-size: 1.3em;
+}
+
+.vscode-dark h4 {
+  color: #efc58b;
+  font-size: 1.15em;
+}
+
+.vscode-dark h5 {
+  color: #c3cafa;
+  font-size: 1.05em;
+}
+
+.vscode-dark h6 {
+  color: #a7b6ca;
+  font-size: 1em;
+}
+
+/* 连续标题之间收紧间距。 */
+.vscode-dark :is(h1, h2, h3, h4, h5) + :is(h2, h3, h4, h5, h6) {
+  margin-top: 0.8em;
 }
