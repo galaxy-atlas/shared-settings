@@ -59,3 +59,7 @@
 .vscode-dark li + li {
   padding-block-start: 0.2em;
 }
+
+.vscode-dark thead th {
+  white-space: nowrap;
+}
