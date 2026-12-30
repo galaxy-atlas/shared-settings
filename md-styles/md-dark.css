@@ -1,4 +1,12 @@
 /* VS Code Markdown 预览 · 深色主题 */
+.vscode-dark {
+  letter-spacing: 0.03em;
+}
+
+.vscode-dark pre {
+  letter-spacing: normal;
+}
+
 .vscode-dark :is(h1, h2, h3, h4, h5, h6) {
   line-height: 1.45;
   margin-block: 1.85em 0.85em;
